@@ -1,2 +1,2 @@
 ## Welcome to the heap-overflow wiki!
-[[images/ICON.png]]
+[[images/Name_Icon.png]]
