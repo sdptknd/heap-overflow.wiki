@@ -24,25 +24,27 @@ To contribute for this project you need to do the following things.
 
 3. Dependancies
 
-   eslint - developer dependancy for standardising code. Rules are preset in `.eslintrc.json` and lint check can be done by running `npx eslint <filePath>`
+   **eslint** - developer dependancy for standardising code. Rules are preset in `.eslintrc.json` and lint check can be done by running `npx eslint <filePath>`
 
-   mocha - developer dependancy for unit tests as a testing framework
+   **mocha** - developer dependancy for unit tests as a testing framework
 
-   supertest - developer dependancy for server test
+   **supertest** - developer dependancy for server test
 
-   nodemon - developer dependancy for running the server code.
+   **nodemon** - developer dependancy for running the server code.
 
-   express - server side dependancy
+   **express** - server side dependancy
 
-   cookie-parser - parses cookies
+   **cookie-parser** - parses cookies
 
-   moment - time formatting 
+   **moment** - time formatting 
 
-   sqlite - as database driver
+   **sqlite3** - as database driver
+
+   **pug** - for html templating
 
 ## Database
 
-   We are using `sqlite3` as our database.
+   We are using **sqlite3** as our database.
 
 ## Project skeleton
 
