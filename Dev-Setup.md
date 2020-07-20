@@ -48,13 +48,17 @@ To contribute for this project you need to do the following things.
 
 ## Project skeleton
 
-   public directory for files those are directly available to the user 
+[[images/dir-structure.png]]
 
-   test directory for test related code
+   **public** directory for files those are directly available to the user. This directory have **images**, **styles**, **scripts** sub-directories for front-end images, css files and scripts
 
-   src directory for source files those are responsible for back-end.
+   **test** directory for test related code
 
-   scripts directory for dev setup, there are git hook; **make sure you run this script when you have cloned the repository.**
+   **src** directory for source files those are responsible for back-end.
+
+   **views** directory for **.pug** template files
+
+   **scripts** directory for dev setup, there are git hook; **make sure you run this script when you have cloned the repository.**
 
    #### to run hook scripts go to your project directory then run these commands
 
