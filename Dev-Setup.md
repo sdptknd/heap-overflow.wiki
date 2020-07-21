@@ -42,6 +42,8 @@ To contribute for this project you need to do the following things.
 
    **pug** - for html templating
 
+   **node-fetch** - for making http requests
+
 ## Database
 
    We are using **sqlite3** as our database.
