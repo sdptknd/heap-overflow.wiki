@@ -48,7 +48,17 @@ To contribute for this project you need to do the following things.
 
 ## Project skeleton
 
-[[images/dir-structure.png]]
+```
+.
+├── package.json
+├── package-lock.json
+├── public
+│   ├── images
+│   └── styles
+├── scripts
+├── src
+└── views
+```
 
    **public** directory for files those are directly available to the user. This directory have **images**, **styles**, **scripts** sub-directories for front-end images, css files and scripts
 
