@@ -48,6 +48,25 @@ To contribute for this project you need to do the following things.
 
    **node-fetch** - for making http requests
 
+## Environment Setup
+
+<table cellpadding="2" cellspacing="0">
+<tbody><tr style="font-weight: bold; background-color: #aaa;">
+</tr>
+<tr style="background-color: #f0f0f0">
+<td>Name</td><td>use</td><td>Default</td>
+</tr>
+<tr style="background-color: #ffffff">
+<td>ho_db_path</td><td>To tell which db path to use</td><td>“data/heap_overflow_production.db”</td>
+</tr>
+<tr style="background-color: #f0f0f0">
+<td>ho_client_id (*required)</td><td>To specify client_id for github OAuth</td><td>none</td>
+</tr>
+<tr style="background-color: #ffffff">
+<td>ho_client_secret (*required)</td><td>To specify client_secret for github OAuth</td><td>none</td>
+</tr>
+</tbody></table>
+
 ## Database
 
    We are using **sqlite3** as our database.
