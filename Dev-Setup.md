@@ -56,6 +56,7 @@ To contribute for this project you need to do the following things.
 |ho_client_id (*required)|To specify client_id for github OAuth|none|
 |ho_client_secret (*required)|To specify client_secret for github OAuth|none|
 
+Optionally environment variables can be put in **.env** file
 
 
 
@@ -86,6 +87,8 @@ To contribute for this project you need to do the following things.
    **views** directory for **.pug** template files
 
    **scripts** directory for dev setup, there are git hook; **make sure you run this script when you have cloned the repository.**
+
+   **dotenv*** for populating environment variables
 
    #### to run hook scripts go to your project directory then run these commands
 
