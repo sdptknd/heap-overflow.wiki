@@ -54,9 +54,9 @@ To contribute for this project you need to do the following things.
 
 | Name | Description | Default |
 |-|-|-|
-|ho_db_path|To tell which db path to use|“data/ho_production.db”|
-|ho_client_id (*required)|To specify client_id for github OAuth|none|
-|ho_client_secret (*required)|To specify client_secret for github OAuth|none|
+|HO_DB_PATH|To tell which db path to use|“data/ho_production.db”|
+|HO_CLIENT_ID (*required)|To specify client_id for github OAuth|none|
+|HO_CLIENT_SECRET (*required)|To specify client_secret for github OAuth|none|
 
 Optionally environment variables can be put in **.env** file
 
