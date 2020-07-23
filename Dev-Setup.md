@@ -30,6 +30,8 @@ To contribute for this project you need to do the following things.
 
    **supertest** - developer dependency for server test
 
+   **morgan** - developer dependency for HTTP request logger
+
    **nodemon** - developer dependency for running the server code.
 
    **sinon** - mocking in tests
