@@ -57,6 +57,7 @@ To contribute for this project you need to do the following things.
 |HO_DB_PATH|To tell which db path to use|“data/ho_production.db”|
 |HO_CLIENT_ID (*required)|To specify client_id for github OAuth|none|
 |HO_CLIENT_SECRET (*required)|To specify client_secret for github OAuth|none|
+|PORT|To specify the port to use|8000|
 
 Optionally environment variables can be put in **.env** file
 
